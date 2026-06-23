@@ -1,1 +1,1 @@
-
++ pdflatex Dictionary.tex

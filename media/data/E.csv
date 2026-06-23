@@ -1,0 +1,21 @@
+word|definition|syn|ref
+Échec |Un test est considéré en échec si son résultat obtenu ne correspond pas au résultat attendu. ||
+Effet de sonde |L'effet sur le composant ou le système de l'instrument de mesure lorsque le composant ou le système est mesuré, p. ex. par un outil de test de performance ou un moniteur. Par exemple, les performances peuvent être légèrement inférieures lorsque des outils de test de performance sont utilisés. ||
+Efficacité |Mesure selon laquelle les objectifs corrects et complets sont atteints.|Voir aussi : Efficience |Ref : ISO 9241
+Efficience |Ressources utilisées par rapport à la mesure selon laquelle les utilisateurs atteignent des objectifs précis.|Voir aussi : Efficacité |Ref : ISO 9241
+Élément de configuration |Un ensemble de matériels, logiciels (ou les deux), qui fait partie de la gestion de configuration et est traité comme une entité unitaire dans le processus de gestion de configuration. ||Ref : ISO 24765
+Élément de couverture |Un attribut ou une combinaison d'attributs qui est dérivé d'une ou de plusieurs conditions de test en utilisant une technique de test qui permet de mesurer la précision de l'exécution du test. ||Ref : D’après ISO 29119
+Entrée |Données reçues par un composant ou un système à partir d'une source externe. ||Ref : ISO 24765
+Entrées de test |Données reçues d’une source externe par l’objet de test pendant son exécution. Les sources externes peuvent être matérielles, logicielles ou humaines. ||
+Environnement de test |Environnement contenant le matériel, les instruments, les simulateurs, les outils logiciels et les autres éléments de support nécessaires à l’exécution d’un test.|Synonyme : Banc de test |Ref : ISO 24765
+Environnement opérationnel |Produits matériels et logiciels installés sur un site utilisateur ou client où le composant, ou système, à tester sera utilisé. Le logiciel peut inclure systèmes d’exploitation, des gestionnaires de bases de données et d’autres applications. ||
+Erreur |Action humaine produisant un résultat incorrect.|Synonyme : confusion|Ref : ISO 24765
+Estimation d’erreur|Technique de test qui consiste à dériver les tests sur la base de la connaissance des défaillances passées ou de la connaissance générale des modes de défaillance.||Ref : ISO 29119
+Estimation des tests |Approximation calculée d’un résultat lié à divers aspects du test (ex. effort accompli, date d’achèvement, coûts induits, nombre de cas de test, etc.) qui est utilisable malgré des données d’entrée incomplètes, incertaines ou altérées. ||
+Exécution des tests |Processus consistant à exécuter un test sur un composant ou système en test, en produisant le(s) résultat(s) obtenu(s)s. ||
+Exercé |Un élément d’un programme est dit être exercé par un cas de test quand les valeurs d’entrée causent l’exécution de cet élément, tel qu’une instruction, décision ou autre élément de structure. ||
+Exigence |Une stipulation qui énonce des critères à satisfaire.||Ref : ISO 24765
+Exigence fonctionnelle |Une exigence qui spécifie une fonction qu’un composant ou système doit être capable de remplir. ||Ref : D’après ISO 24765
+Exigence non-fonctionnelle |Exigence qui décrit comment le composant ou le système réalisera ce qu'il est censé faire. ||Ref : D’après ISO 24765
+Exigence testable |Exigence exprimée en des termes permettant le démarrage de la conception des tests (et ultérieurement des cas de test) et l'exécution des tests pour déterminer si l'exigence a été satisfaite. ||Ref : D'après IEEE 610
+Extreme programming (XP)|Une méthodologie d'ingénierie de logiciels utilisée dans le développement logiciel Agile. Les pratiques de base sont la programmation par paire, la revue de code approfondie, les tests unitaires de tout le code, la simplicité et la clarté du code.| Voir aussi : Développement de logiciels en Agile |

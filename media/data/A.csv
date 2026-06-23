@@ -1,0 +1,18 @@
+word|definition|syn|ref
+Accessibilité |La mesure de la façon dont un composant ou un système peut être utilisé par des personnes couvrant le plus grand nombre de caractéristiques et de capacités pour atteindre un but précis dans un contexte d'utilisation précis.||Ref : D’après ISO 25010
+Amélioration de processus |Un programme d’activités conçues pour améliorer la performance et la maturité des processus de l’organisation, et le résultat d’un tel programme. ||Ref : CMMI
+Amélioration du processus de test |Programme d'activités visant à améliorer le rendement et la maturité des processus de test de l'organisation et les résultats d'un tel programme.||Ref : D’après CMMI
+Analyse de risque |Le processus général d'identification et d'évaluation des risques. ||
+Analyse de test |L'activité qui identifie les conditions de test en analysant les bases de test. ||
+Analyse des causes racines |Une technique d’analyse au but d’identifier les causes premières de défauts. En dirigeant les mesures correctives sur les causes premières, on espère que la probabilité de réapparition des défauts soit minimisée.|Synonyme : Analyse causale |
+Analyse des valeurs limites |Une technique de conception de tests boîte noire dans laquelle les cas de tests sont conçus sur la base des valeurs limites.|Voir aussi : Valeur limite |
+Analyse d'impact |L'identification de tous les produits d’activités touchés par un changement, y incluant une estimation des ressources nécessaires pour accomplir le changement. ||Ref : D’après ISO 24765
+Analyse dynamique |Le processus d’évaluation du comportement (p.ex. performance mémoire, utilisation CPU) d’un composant ou système pendant son exécution.||Ref : D’après IEEE 610
+Analyse statique |Processus d'évaluation d'un composant ou d'un système sans l'exécuter, en fonction de sa forme, de sa structure, de son contenu ou de sa documentation. ||Ref : D’après ISO 24765
+Anomalie|Toute condition qui dévie des attentes basées sur les exigences de spécifications, documents de conception, documents utilisateurs, standards etc, ou des perceptions ou expériences de quelqu’un. Les anomalies peuvent être trouvées pendant, mais pas uniquement, les revues, tests, analyses, compilations ou utilisation des produits logiciels ou de la documentation applicable.|Voir aussi : défauts, déviation, erreur, faute, défaillance, incident, problème|Ref : IEEE 1044
+Approche du test |L’implémentation de la stratégie de test pour un projet spécifique. ||
+Aptitude fonctionnelle |La mesure selon laquelle un composant ou un système fournit des fonctions qui répondent aux besoins exprimés et implicites lorsqu'il est utilisé dans des conditions spécifiées.|Synonymes : fonctionnalité |Ref : D’après ISO 25010
+Article de test |Une partie d'un objet de test utilisé dans le processus de test. |Voir aussi : Objet de test |
+Assurance qualité |Partie de la gestion de la qualité visant à fournir l’assurance que les exigences qualité seront atteintes. ||Ref : ISO 9000
+Audit |Examen indépendant d'un produit du travail, d'un processus ou d'un ensemble de processus qui est effectué par un tiers pour évaluer la conformité aux spécifications, aux normes, aux accords contractuels ou à d'autres critères.||Ref : D’après IEEE 1028
+Automatisation des tests |Utilisation de logiciels pour exécuter ou supporter des activités de tests, p.ex. gestion des tests, conception des tests, exécution des tests ou vérification des résultats. ||

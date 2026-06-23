@@ -1,0 +1,9 @@
+word|definition|syn|ref
+Déboguer |Le processus de trouver, analyser et éliminer les causes de défaillance dans les logiciels. ||
+Décision |Type d'instruction dans lequel le choix entre deux ou plusieurs résultats possibles contrôle l'ensemble des actions qui en résulte. ||Ref : ISO 29119
+Défaillance |Événement dans lequel un composant ou un système n'exécute pas une fonction requise dans les limites spécifiées. ||Ref : D’après ISO 24765
+Défaut |Une imperfection ou une déficience d'un produit d’activités lorsqu'il ne répond pas à ses exigences ou à ses spécifications.|Synonymes : bug, faute |Ref : D’après IEEE 1044
+Densité de défauts |Le nombre de défauts par unité de mesure d'un produit d’activités.|Synonyme : densité de fautes |Ref : D’après ISO 24765
+Diagramme d’États |Un diagramme qui décrit les états que peut avoir un composant ou système, et qui montre les événements ou circonstances qui causent et/ou résultent en un changement d’un état à un autre.|Synonyme : Diagramme états-transitions|Ref : D’après ISO 24765
+Disponibilité |Degré par lequel un composant ou un système est opérationnel et accessible quand il doit être utilisé.||Ref : D’après ISO 25010
+Données de test |Données créées ou sélectionnées pour satisfaire les préconditions d'exécution et les entrées pour exécuter un ou plusieurs cas de test. ||Ref : D’après ISO 29119

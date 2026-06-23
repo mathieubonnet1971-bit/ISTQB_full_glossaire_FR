@@ -1,0 +1,19 @@
+word|definition|syn|ref
+Scribe |Une personne qui consigne l'information pendant les réunions de revue.|Synonyme : Greffier | Ref : D’après IEEE 1028
+Script de test |Une séquence d'instructions pour l'exécution d'un test.|Voir aussi : Procédure de test |
+Scrum |Un cadre progressif et itératif pour gérer des projets. Généralement utilisé dans le développement logiciel agile.|Voir aussi : Développement logiciel Agile |
+Sécurité |La mesure selon laquelle une composante ou un système protège l'information et les données afin que les personnes ou d'autres composantes ou systèmes aient le degré d'accès approprié à leurs types et niveaux d'autorisation. || Ref : D’après ISO 25010
+Session de test |Laps de temps continu passé à exécuter des tests. En test exploratoire, chaque session de test se focalise sur une charte, mais les testeurs peuvent aussi explorer de nouvelles opportunités ou problèmes durant une session. Le testeur crée et exécute des cas de test à la volée et enregistre leurs évolutions.|Voir aussi : Test exploratoire |
+Sévérité |Degré qu’à l’impact d’une anomalie sur le développement ou l’utilisation d’un composant ou système. ||
+Simulateur |Un appareil, programme ou système utilisé pendant les tests, qui se comporte ou fonctionne comme un système donné à la réception d’entrées.|Voir aussi : Emulateur | Ref : ISO 24765
+Simulation |Représentation d’une sélection de caractéristiques de comportement d’un système physique ou abstrait par un autre système. || Ref : ISO 2382
+Sortie |Données transmises par un composant ou un système à une destination externe. || Ref : D’après ISO 24765
+Spécification |Un document qui spécifie, idéalement de façon complète, précise et vérifiable, les exigences, conceptions, comportements et autres caractéristiques d’un composant ou système, et souvent, les procédures pour déterminer si ces stipulations ont été satisfaites.||Ref : D’après IEEE 610
+Spécification de cas de test |Documentation d'un ensemble constitué d'un ou plusieurs cas de test.|Voir aussi : Spécification de test | Ref : ISO 29119
+Spécification de composant |Une description des fonctions de composant en termes de valeurs de sortie pour des valeurs d’entrée spécifiées sous des conditions spécifiées, ainsi que les comportements non-fonctionnels requis (p.ex; utilisation des ressources).||
+Stabilité |La mesure selon laquelle un composant ou un système peut être modifié de manière efficace et efficiente sans introduire de défauts ou dégrader la qualité d'un produit existant. || Ref : ISO 25010
+Stratégie de test |Documentation qui exprime les exigences génériques pour tester dans le cadre d'un ou de plusieurs projets exécutés au sein d'une organisation, fournissant des détails sur la façon dont les tests doivent être effectués, et qui est alignée sur la politique de test.|Synonyme : Stratégie de test organisationnel | Ref : D’après ISO 29119
+Suite de tests |Ensemble de cas de test ou de procédures de test à exécuter dans un cycle de test spécifique.|Synonymes : Suite de cas de test, Ensemble de tests |
+Sûreté |La capacité qu'un système ne pourra pas, dans des conditions définies, conduire à un état dans lequel la vie humaine, la santé, la sécurité des personnes et des biens ou l'environnement est en danger. || Ref : D’après ISO 24765
+Système |Ensemble d'éléments en interaction organisés pour accomplir une fonction ou un ensemble de fonctions spécifiques. || Ref : D’après ISO 24785
+Système sous test |Un type d'objet de test qui est un système. ||

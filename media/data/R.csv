@@ -1,0 +1,34 @@
+word|definition|syn|ref
+Rapport d’avancement de test |Un rapport de test produit à intervalles réguliers sur l'état d'avancement des activités de test par rapport à une base de référence, aux risques et aux solutions alternatives nécessitant une décision.|Synonyme : Rapport sur le statut des tests |
+Rapport de défaut |Documentation de la survenance, de la nature et de l'état d'un défaut.|Voir aussi : Rapport d'incident Synonymes : rapport de bogue |
+Rapport de synthèse de test |Un rapport de test qui fournit une évaluation des éléments de test en comparaison avec les critères de sortie.|Synonyme : rapport de test|Ref : ISO 29119
+Rapport de test |Documentation résumant les activités et les résultats des tests. ||
+Rapport d'incident |Documentation de l'événement, de la nature et de l'état d'un incident.|Synonymes : rapport de déviation, rapport d'incident de test logiciel, rapport d'incident de test |Ref : ISO 29119
+Rational Unified Process (RUP)|Un cadre propriétaire et adaptable décrivant le processus itératif de développement d'un logiciel. Le processus comprend quatre phases du cycle de vie du projet: création, élaboration, construction et transition. ||
+Réalisation d’une mesure |Le processus d’attribution d’une mesure chiffrée ou d’une catégorie à une entité pour décrire un attribut de cette entité. ||Ref : D’après ISO 25040
+Réduction des risques |Le processus par lequel les décisions sont prises et les mesures de protection sont mises en œuvre pour réduire ou maintenir les risques à des niveaux spécifiés.|Synonyme : Contrôle des risques |
+Régression |Dégradation de la qualité d'un composant ou d'un système en raison d'un changement. ||
+Relecture technique |Type de revue dans laquelle un auteur conduit la revue en parcourant avec les participants un produit d’activités. Les participants posent des questions et font des commentaires sur des problèmes possibles.|Synonymes : Relecture technique Structurée Ref : D’après ISO 20246|
+Reporting de test |Collecte et analyse des données provenant des activités de test, puis consolidation des données dans un rapport pour informer les parties prenantes.|Voir aussi : Processus de test |
+Résultat |Les conséquences / résultats de l’exécution d’un test. Cela inclut les sorties vers des écrans, les modifications de données, rapports et messages d’information envoyés.|Voir aussi : Résultat effectif, Résultat attendu Synonyme : Résultat du test |
+Résultat attendu |Comportement observable prévu d'un composant ou d'un système s'exécutant dans des conditions spécifiées, sur la base de sa spécification ou d'une autre source.|Synonymes : résultat escompté, résultat prévu Ref : D’après ISO 29119|
+Résultat de décision |Le résultat d'une décision qui détermine la prochaine instruction à exécuter. ||
+Résultat effectif |Comportement produit / observé quand un composant ou un système est testé.|Synonyme : Sortie effective |
+Réunion rétrospective |Une réunion à la fin d’un projet durant laquelle les membres d’une équipe de projet évaluent le projet et tirent des leçons qui peuvent être appliquées au projet suivant.|Synonyme : réunion post-projet |
+Réussite |Un test est considéré comme réussi si les résultats effectifs correspondent aux résultats attendus. ||
+Réviseur |Un participant à une revue, qui identifie les problèmes dans le produit du travail.|Synonymes : Vérificateur, Inspecteur|Ref : D’après ISO 20246
+Revue |Type de tests statiques au cours desquels un produit d’activités ou un processus de travail est évalué par une ou plusieurs personnes afin de détecter les problèmes et d'apporter des améliorations. ||Ref : D’après IEEE 1028
+Revue ad-hoc |Technique de revue réalisée par des examinateurs indépendants de manière informelle, sans processus structuré. ||Ref : D’après ISO 20246
+Revue basée sur des scénarios |Technique de revue où la revue est guidée par la capacité du produit du travail à réaliser des scénarios spécifiques. ||Ref : ISO 20246
+Revue basée sur les rôles |Technique de revue où les réviseurs évaluent un produit d’activités du point de vue des différents rôles des intervenants.||Ref : D’après ISO 20246
+Revue basée sur une checklist |Technique de revue guidée par une liste de questions ou d'attributs demandés. ||Ref : ISO 20246
+Revue de pairs |Une forme de revue des produits d’activités effectuée par d'autres personnes qualifiées pour effectuer le même travail. ||
+Revue formelle |Une forme de revue qui suit un processus défini avec une documentation formelle des résultats. ||Ref : ISO 20246
+Revue informelle |Un type de revue qui n’est pas basée sur une procédure formelle (documentée).||Ref : ISO 20246
+Revue informelle collective |Une revue informelle effectuée par trois personnes ou plus.||Ref : ISO 20246
+Revue technique |Type d'examen officiel effectué par une équipe de personnel qualifié sur le plan technique qui examine l'adéquation d'un produit d’activités à l'usage pour l'usage auquel il est destiné et identifie les divergences par rapport aux spécifications et aux normes. ||Ref : Gilb and Graham, IEEE 1028
+Risque |Un facteur qui pourrait avoir des conséquences négatives à l'avenir. ||
+Risque produit |Un risque directement lié à l’objet de test.|Voir aussi : Risque |
+Risque projet |Un risque qui a une incidence sur la réussite du projet.|Voir aussi : Risque |
+Risque qualité |Un risque Produit lié à une caractéristique de qualité.|Voir aussi : Caractéristique de qualité, Risque produit. |
+Robustesse |Le degré pour lequel un composant ou système peut fonctionner correctement en présence de données d’entrée invalides ou de conditions environnementales stressantes.|Voir aussi : Tolérance aux fautes, Tolérance aux pannes. |Ref : ISO 24765

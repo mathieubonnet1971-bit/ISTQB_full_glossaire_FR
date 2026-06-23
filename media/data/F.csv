@@ -1,0 +1,7 @@
+word|definition|syn|ref
+Facilitateur |Le leader et la principale personne responsable d'un processus d'inspection ou de revue.|Voir aussi : Modérateur | Ref : D’après IEEE 1028
+Fiabilité |La mesure selon laquelle un composant ou un système exécute des fonctions spécifiées dans des conditions spécifiées pendant une période de temps spécifiée. || Ref : D’après ISO 25010
+Flot de contrôle |Une représentation abstraite de toutes les séquences d’événements (chemins) dans l’exécution d’un composant ou système. || Ref : ISO 29119
+Flot de données |Une représentation abstraite de la séquence et des modifications possibles de l’état des objets de données, où l’état d’un objet est soit création, utilisation ou destruction.|| Ref : Beizer
+Framework de test unitaire |Outil fournissant un environnement pour tests unitaires ou de composant dans lequel un composant peut être testé de façon isolée ou avec des bouchons ou pilotes appropriés. Il fournit aussi une aide au développeur, telle que des fonctionnalités de débogage. || Ref : Graham
+Fuite mémoire |Une défaillance d'accès à la mémoire causée par un défaut dans la logique d’allocation dynamique de l'espace de stockage d’un programme. Cette défaillance fait que le programme ne libère pas la mémoire quand il a fini de l’utiliser, causant au bout du compte la défaillance de ce programme et/ou d'autres processus concurrents par manque de mémoire. ||

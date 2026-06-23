@@ -1,0 +1,126 @@
+% Header
+\fancyhead[LO,LE]{\color{headcolor}\slshape\rightmark}
+\fancyhead[RE,RO]{\color{headcolor}\slshape\leftmark}
+\pagestyle{fancy}
+
+% Footer
+\renewcommand{\headrulewidth}{1.00pt}\color{rulecolor} % Rule under the header
+\fancyfoot[C]{\textbf{\textsf{\thepage}}} % Bottom center footer
+\renewcommand{\footrulewidth}{1.00pt}\color{rulecolor} % Rule under the footer
+\pagestyle{fancy} % Use the custom headers and footers throughout the document
+
+% Redefining center
+\let\oldcenter\center
+\let\oldendcenter\endcenter
+\renewenvironment{center}{\setlength\topsep{-5pt}\oldcenter}{\oldendcenter}
+
+
+% Extracting entry first character
+\usepackage{xparse}
+
+\ExplSyntaxOn
+	\NewExpandableDocumentCommand{\ExtractFirstChar}{sm}
+		{
+			\IfBooleanTF{#1}
+			{
+				\grill_firstchar:V #2
+			}
+			{
+				\grill_firstchar:n { #2 }
+			}
+		}
+	
+	\cs_new:Nn \grill_firstchar:n
+		{
+			\int_compare:nTF { \tl_count_tokens:f { \tl_head:n { #1 } } > 1 }
+			{% we have to redo
+				\grill_firstchar:f { \tl_head:n { #1 } }
+			}
+			{% just one token
+				\tl_head:n { #1 }
+			}
+		}
+	\cs_generate_variant:Nn \tl_count_tokens:n { f }
+	\cs_generate_variant:Nn \grill_firstchar:n { V, f }
+\ExplSyntaxOff
+
+% Circle
+\newcommand{\cornerCircle}{
+\begin{tikzpicture}
+\filldraw[color=brickred, fill=red!5, thick, opacity=0.7](-1,0) circle (0.44);
+\end{tikzpicture}
+}
+
+% Square
+\newcommand{\cornerSquare}{
+\begin{tikzpicture}
+	\node [rectangle,draw] {};
+\end{tikzpicture}
+}
+
+% Logo
+\newcommand{\cornerLogo}{
+	\includegraphics[width=26px]{media/img/ISTQB_0.5}
+}
+
+% Defining Left and Right marks
+\def \borderTextRight{\ExtractFirstChar{\rightmark}}
+\def \borderTextLeft{\ExtractFirstChar{\leftmark}}
+
+% Borders
+\AddToShipoutPicture{% from package eso-pic: put something to the background
+	\ifthenelse{\isodd{\thepage}}{
+		% ODD page: right bar
+			\AtPageLowerLeft{% start the bar at the bottom right of the page
+			\put(\LenToUnit{\dimexpr\paperwidth-1cm},0){% move it to the top right
+				\color{bordercolor}\rule{1cm}{30cm}{\color{white}}%
+			}%
+             % ODD Side letters
+            \put(567,814){\rotatebox{0}{\cornerLogo}}
+%            \color{brickred}\put(570,820){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\ExtractFirstChar{\rightmark}}\par}}}}
+
+            \foreach \w\x\y\z in {A/566.5/790/Aletter, B/563.3/760/Bletter, C/560/730/Cletter, D/556.6/700/Dletter, E/553/670/Eletter, F/550/640/Fletter, G/546.5/610/Gletter, H/543.3/580/Hletter, I/540/550/Iletter, J/536.5/520/Jletter, K/533.3/490/Kletter, L/530/460/Lletter, M/526.7/430/Mletter, N/523.5/400/Nletter, O/520/370/Oletter, P/516.5/340/Pletter, Q/513.3/310/Qletter, R/510/280/Rletter, S/506.8/250/Sletter, T/503.7/220/Tletter, U/500.2/190/Uletter, V/496.8/160/Vletter, W/493/130/Wletter, X/490/100/Xletter, Y/486.7/70/Yletter, Z/483.5/40/Zletter}{ 	% Iterates the variable x through the alphabet
+            \IfFileExists{media/data/\w.csv}
+            {\color{grey_120}\put(\x,\y){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\hyperref[s:\z]{\w}}\par}}}}}
+            {\color{grey_180}\put(\x,\y){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\w}\par}}}}}
+            }
+
+            \put(480,4){\rotatebox{0}{\cornerLogo}}
+%            \color{brickred}\put(483.3,10){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\borderTextLeft}\par}}}}
+		    }%
+	
+	}%
+	{%
+	% EVEN page: left bar
+	\AtPageLowerLeft{% start the bar at the left bottom of the page
+ 	\color{bordercolor}\rule{1cm}{30cm}{\color{white}}%
+	    % EVEN Side letters
+            \put(-30.5,814){\rotatebox{0}{\cornerLogo}}
+%            \color{brickred}\put(-27.8,820){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\borderTextRight}\par}}}}
+
+            \foreach \w\x\y\z in {A/-31/790/Aletter, B/-34.5/760/Bletter, C/-37.8/730/Cletter, D/-41/700/Dletter, E/-44.5/670/Eletter, F/-47.8/640/Fletter, G/-51/610/Gletter, H/-54.3/580/Hletter, I/-57.6/550/Iletter, J/-61/520/Jletter, K/-64.3/490/Kletter, L/-67.8/460/Lletter, M/-71/430/Mletter, N/-74.5/400/Nletter, O/-78/370/Oletter, P/-81/340/Pletter, Q/-84.3/310/Qletter, R/-87.7/280/Rletter, S/-91/250/Sletter, T/-94.5/220/Tletter, U/-97.8/190/Uletter, V/-101/160/Vletter, W/-104.3/130/Wletter, X/-107.7/100/Xletter, Y/-111/70/Yletter, Z/-114/40/Zletter}{ 	% Iterates the variable x through the alphabet
+            \IfFileExists{media/data/\w.csv}
+            {\color{grey_120}\put(\x,\y){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\hyperref[s:\z]{\w}}\par}}}}}
+            {\color{grey_180}\put(\x,\y){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\w}\par}}}}}
+            }
+
+            \put(-117.2,4){\rotatebox{0}{\cornerLogo}}
+%            \color{brickred}\put(-114.3,10){\rotatebox{0}{\scalebox{2}{{\centering\setlength{\fboxrule}{0pt}\framebox[0.47cm]{\borderTextLeft}\par}}}}
+            }
+	}%
+} 
+
+% Fancy rules
+\newcommand{\sectionline}[3]{%
+  \noindent
+  \begin{center}
+  {\color{#1}
+    \resizebox{#3\linewidth}{1ex}
+    {{%
+    {\begin{tikzpicture}
+    \node  (C) at (0,0) {};
+    \node (D) at (9,0) {};
+    \path (C) to [ornament=#2] (D);
+    \end{tikzpicture}}}}}%
+    \end{center}
+  }

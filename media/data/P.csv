@@ -1,0 +1,22 @@
+word|definition|syn|ref
+Partition d’équivalence |Une portion d’un domaine d’entrée ou de sortie pour laquelle le comportement d’un composant ou système est supposé être le même, basé sur ces spécifications.|Synonyme : classe d'équivalence |
+Partitionnement d'équivalence |Technique de test boîte-noire dans laquelle les cas de test sont conçus pour exercer des partitions d'équivalence en utilisant un élément représentatif de chaque partition.|Synonyme : tests de partitions|Ref : D’après ISO 29119
+Performance |La mesure selon laquelle une composante ou un système utilise le temps, les ressources et la capacité dans l'accomplissement de ses fonctions assignées.|Synonymes : Comportement dans le temps, Efficience de la performance. |Ref : D’après ISO 25010
+Pilotage des tests |Une activité de gestion des tests qui comprend la vérification de l'état des activités de test, l'identification de tout écart par rapport à l'état planifié ou attendu, et le reporting aux parties prenantes.|Voir aussi : Gestion des tests |
+Pilote |Un composant logiciel ou outil de tests qui remplace un composant qui contrôle et/ou appelle un composant ou système. ||Ref : D’après TMap
+Plan de revue |Un document décrivant l'approche, les ressources et le calendrier des activités de la revue envisagée. Il identifie, entre autres, les documents et le code devant être revus, aussi bien que les critères d'entrée et de sortie à appliquer en cas de revue formelle et la logique ayant motivé leur choix. C'est un rapport du processus de planification de revue. ||
+Plan de test |Documentation décrivant les objectifs de test à atteindre et les moyens et le calendrier pour les atteindre, organisée pour coordonner les activités de test. ||Ref : D’après ISO 29119
+Plan de test maître |Un plan de test qui est utilisé pour coordonner plusieurs niveaux de test ou types de test.|Voir aussi : Plan de test |
+Planification de test |Activité de définition ou de mise à jour d’un plan de test. ||
+Planning de test |Liste d’activités, de tâches ou d’évènements du processus de test mentionnant leurs dates et/ou heures de début et fin et interdépendances. ||
+Planning Poker |Une technique d'estimation basée sur le consensus, utilisée la plupart du temps pour estimer l'effort ou la taille relative des User Stories en développement logiciel Agile. C'est une variation de la méthode Wideband Delphi utilisant un jeu de cartes avec des valeurs représentant les estimations de charges de l'équipe. |Voir aussi : Développement logiciel Agile, Wideband Delphi |
+Politique de test |Document de haut niveau décrivant les principes, approches et objectifs majeurs de l’organisation concernant l’activité de test.|Synonyme : politique de test organisationnelle |
+Portabilité |Facilité avec laquelle un produit logiciel peut être transféré d’un environnement matériel ou logiciel vers un autre. ||Ref : ISO 25010
+Postcondition |L'état attendu d'un élément de test et de son environnement à la fin de l'exécution d'un cas de test. ||
+Précondition |L'état requis d'un élément de test et de son environnement avant l'exécution d'un cas de test. ||
+Priorité |Un niveau d’importance (métier) affecté à un élément (p.ex. à un défaut). ||
+Problème |Une cause sous-jacente inconnue d'un ou de plusieurs incidents.||Ref : ISO 24765
+Procédure de test |Une séquence de cas de test dans l'ordre d'exécution, et toutes les actions associées qui peuvent être nécessaires pour mettre en place les préconditions initiales et toutes les activités de bouclage après l'exécution.|Voir aussi : Script de test |Ref : ISO 29119
+Processus |Ensemble d’activités liées qui transforment des entrées en sorties.||Ref : ISO 12207
+Processus de test |Ensemble d'activités interdépendantes comprenant la planification des tests, le suivi et le contrôle des tests, l'analyse de test, la conception des tests, l’implémentation des tests, l'exécution des tests et la clôture des tests. ||
+Projet |Un projet est un ensemble unique d’activités, contrôlées et coordonnées, avec des dates de début et de fin, effectuées avec pour objectif de conformité à des exigences spécifiques, incluant des contraintes de temps, de coût et de ressources. ||Ref : ISO 9000

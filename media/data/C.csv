@@ -1,0 +1,37 @@
+word|definition|syn|ref
+Calendrier d'exécution des tests |Un ordonnancement de l'exécution des suites de tests au sein d'un cycle de test. ||
+Caractéristique |Un attribut d’un composant ou système, spécifié ou suggéré par la documentation d’exigences (p.ex. contraintes de fiabilité, disponibilité ou de conception). |Synonyme : caractéristique logicielle |Ref : D’après IEEE 1008
+Caractéristique de qualité |Catégorie d'attributs d'un produit qui a une incidence sur la qualité.|Synonymes : caractéristique de qualité, caractéristique du produit logiciel, caractéristique de qualité du logiciel, attribut qualité. |Ref : ISO 24765
+Cas d’utilisation |Séquence de transactions dans un dialogue entre un acteur et un composant ou un système avec un résultat concret. L'acteur peut être un utilisateur ou tout ce qui peut échanger des informations avec le système. ||
+Cas de test |Un ensemble de conditions préalables, de données d'entrée, d'actions (le cas échéant), de résultats attendus et de postconditions, élaboré sur la base des conditions de test. ||Ref : D’après ISO 29119
+Cas de test de bas niveau |Un cas de test avec des valeurs concrètes en entrée et en sortie.|Voir aussi : Cas de test de haut niveau. Synonymes : Cas de test concret |
+Cas de test de haut niveau |Un cas de test sans valeurs concrètes pour les données d'entrée et les résultats attendus.|Synonymes : cas de test abstrait, cas de test logique. Voir aussi : Cas de test de bas niveau |
+Cause racine |Une source de défaut telle que si elle est retirée, l’apparition de ce type de défaut est diminuée ou supprimée. ||Ref : CMMI
+Charte de test |Documentation des activités de test dans le cadre de tests exploratoires basés sur des sessions. |Voir aussi : Tests exploratoires. Synonyme : Charte |
+Chemin |Séquence d’événements, p.ex instructions exécutables, d’un composant ou système d’un point d’entrée jusqu’à un point de sortie.|Synonyme : Chemin de flot de contrôle |
+Clôture des tests |L'activité qui rend les actifs de test disponibles pour une utilisation ultérieure, laisse les environnements de test dans un état satisfaisant et communique les résultats des tests aux parties prenantes concernées. ||Ref : D’après ISO 29119
+Code inatteignable |Code qui ne peut être atteint et est de ce fait impossible à exécuter. |Synonyme : Code mort |
+Compatibilité |Le degré de capacité d'un composant ou d'un système à échanger des informations avec d'autres composants ou systèmes. ||
+Complexité |Le degré par lequel un composant ou système a une conception et/ou une structure interne qui est difficile à comprendre, maintenir et vérifier. |Voir aussi : Complexité Cyclomatique. |
+Comportement |La réponse d’un composant ou d’un système à un ensemble de valeurs d’entrées et de préconditions. ||
+Composant |Un élément logiciel minimal qui peut être testé isolément.|Synonymes : module, unité |
+Conception des tests |Activité consistant à dériver et à spécifier des cas de test à partir des conditions de test.|Voir aussi : Spécification de la conception des tests |Ref : D’après ISO 29119
+Condition |Expression logique qui peut être évaluée à Vrai ou Faux, p.ex. A>B.|Synonyme : condition de branchement. Voir aussi Condition de tests.|
+Condition de test |Un aspect des bases de test qui est pertinent pour atteindre des objectifs de test spécifiques.|Synonymes : exigence de test, situation de test |
+Configuration |Composition d’un composant ou système défini par le nombre, la nature et les interconnexions de ses parties constituantes. ||
+Conformité |Capacité d’un produit logiciel à adhérer à des standards, conventions ou consignes dans des lois ou prescriptions similaires. ||Ref : IEEE 730
+Constat |Résultat d'une évaluation qui identifie une question, un problème ou une possibilité importante. ||
+Contrôle des tests |Une tâche de gestion des tests qui traite du développement et de l’application d’un ensemble d’actions correctives pour remettre un projet de test sur les rails quand les métriques de suivi indiquent une déviation par rapport à ce qui a été prévu.|Voir aussi : Gestion des tests |
+Contrôle qualité|Les activités et les techniques opérationnelles de la gestion de la qualité axées sur l'atteinte des exigences qualité. ||Ref : D'après ISO 8402
+Coût de la qualité |Le coût total imputé aux activités et problèmes liés à la qualité, souvent divisé en coûts de prévention, coûts d’estimation, coûts des défaillances internes et coûts des défaillances externes. ||
+Couverture |Le degré, exprimé en pourcentage, selon lequel un élément de couverture spécifié a été exécuté lors d’une suite de test.|Synonyme : couverture de test |Ref : ISO 29119
+Couverture de code |Une méthode d’analyse qui détermine quelles parties du logiciel ont été exécutées (couvertes) par une suite de tests et quelles parties ne l’ont pas été, p.ex. couverture des instructions, des décisions ou des conditions. ||
+Couverture des décisions |La couverture des résultats des décisions. ||
+Couverture des instructions |Le pourcentage des instructions exécutables qui ont été exécutées par une suite de tests. ||
+Couverture structurelle |Mesure de couverture basée sur la structure interne du composant. ||
+Critère d’acceptation |Le critère de sortie que doit satisfaire un composant ou un système de façon à être accepté par un utilisateur, client ou une autre entité autorisée.||Ref : ISO 24765
+Critères de sortie |L'ensemble des conditions pour la complétion formelle d'une tâche définie.|Synonymes : critères d'achèvement, critères d'achèvement des tests, définition du terminé.|Ref : D’après Gilb and Graham
+Critères d'entrée |L'ensemble des conditions pour le démarrage formel d'une tâche définie.|Synonyme : définition du prêt |Ref : Gilb and Graham
+Cycle de test |Exécution du processus de test sur une version unique et identifiable d’un objet de test. ||
+Cycle de vie du développement logiciel |Les activités réalisées à chaque étape du développement d'un logiciel et la façon dont elles sont reliées logiquement et chronologiquement. ||
+Cycle de vie logiciel |Une période temporelle qui commence lorsqu’un produit logiciel est conçu et se termine lorsque le logiciel n’est plus disponible à l’usage. Le cycle de vie logiciel inclut typiquement une phase de mûrissement, une phase d’exigences, une phase de conception, une phase d’implémentation, une phase de test, une phase d’installation et livraison, une phase d’opération et de maintenance, et parfois une phase de retrait.||Note: ces phases peuvent se recouper ou être exécutées de façon itérative.

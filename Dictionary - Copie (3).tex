@@ -1,0 +1,266 @@
+\documentclass[10pt,a4paper,twoside,onecolumn]{article} % 10pt font size, A4 paper and two-sided margins
+%----------------------------------------------------------------------------------------
+%   PACKAGES AND OTHER DOCUMENT CONFIGURATIONS
+%----------------------------------------------------------------------------------------
+
+\input{media/TeX/HeaderLib}
+\usepackage[top=1.73cm,bottom=1.73cm,left=1.35cm,right=1.35cm,columnsep=30pt,headsep=10pt]{geometry} % Document margins and spacings
+%----------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------
+%   SETUP
+%----------------------------------------------------------------------------------------
+
+% Watermark
+%=============================================== DRAFT ====================================================
+\SetWatermarkText{}
+\SetWatermarkScale{4.5}
+\SetWatermarkColor[gray]{0.85}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+% Title
+%=============================================== TITLE ====================================================
+\def\dictTitle{\Large{\lettrine[lines=1]{\color{titlecolor}\textbf{G}}{lossaire CFTL/ISTQB}}}
+\def\dictAuthor{\small{--- Version 3.2F ---}}
+\def\dictDescription{\normalsize{\color{descrcolor}}
+	\begin{center}
+		\noindent\textbf{Traduction française du glossaire de niveau fondation\\
+		International Software Testing Qualification Board\\
+		Comité Français des Tests Logiciels}
+	\end{center}
+	\vspace{5mm}
+	\textbf{Copyright Notice © ISTQB / CFTL 2018}\\
+	Ce document peut être copié dans son entièreté, ou des extraits peuvent être effectués, si la source
+	est mentionnée.\\\\
+	\textbf{Note :} Ce glossaire recouvre l’ensemble des termes introduits dans le syllabus ISTQB / CFTL Testeur
+	Certifié au niveau fondation et seulement ceux-là.}
+% \def\colNumber{2}
+\def\colNumber{2}
+% \def\colNumber{4}
+% \def\colNumber{5}
+\def\pixWidth{5}        % Pix with in mm
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+% CSV grey_178
+%=========================================== CSV SEPARATOR ================================================
+\DTLsetseparator{|}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+% Defining every parts of the entry (csv columpns)
+%============================================== COLUMNS ===================================================
+\newcommand{\Mword}{}
+\newcommand{\Mdefinition}{}
+\newcommand{\Msyn}{}
+\newcommand{\Mref}{}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+% CSV header and dictionary entry...
+% Entries
+\newcommand{\dictEntry}[1]{
+% \vspace*{0 mm}
+\vbox{
+\color{rulecolor}
+\refstepcounter{#1letter}\label{s:#1letter}
+\vspace*{2 mm}
+\hrule height 1.0pt
+\mainLetter{#1}
+% \section*{#1}
+% \section*{$$\mathbfcal{#1}$$}
+\hrule height 1.0pt
+\vspace{0.5 mm}
+}
+\DTLforeach*
+    {entries#1}% database label
+%============================================= CSV HEADER =================================================
+    {\word=word,\definition=definition,\syn=syn,\ref=ref}% assignment
+    {% Stuff to do at each iteration:
+    
+	\color{entrycolor1}\markboth{\word}{\word}
+	\ifx\word\empty
+		\renewcommand{\Mword}{}
+	\else
+		\renewcommand{\Mword}{
+		\fontsize{8pt}{8pt}\textbf{\MakeUppercase{\word}}
+		\fontsize{5pt}{5pt}\color{grey_80}\ding{108}}
+    \fi
+
+	\ifx\definition\empty
+		\renewcommand{\Mdefinition}{\color{grey_80}\fontsize{5pt}{5pt}}
+	\else
+		\renewcommand{\Mdefinition}{\color{grey_50}\normalsize\definition\hspace{2mm}\color{grey_80}\fontsize{5pt}{5pt}}
+	\fi
+
+	\ifx\syn\empty
+		\renewcommand{\Msyn}{\color{grey_80}\fontsize{5pt}{5pt}}
+	\else
+		\renewcommand{\Msyn}{\color{grey_120}\normalsize\textbf{\syn}\hspace{2mm}\color{grey_80}\fontsize{5pt}{5pt}}
+	\fi
+	
+	\ifx\ref\empty
+		\renewcommand{\Mref}{\color{grey_80}\fontsize{5pt}{5pt}}
+	\else
+		\renewcommand{\Mref}{\color{grey_120}\normalsize\textit{\ref}\hspace{2mm}\color{grey_80}\fontsize{5pt}{5pt}}
+	\fi
+
+    
+%    \hypertarget{\word}{\Mword} {\Mdefinition} {\Msyn} {\Mref} \vfill\par
+	\vbox{%
+		\hypertarget{\word}{\Mword}%
+		\Mdefinition%
+		\Msyn%
+		\Mref%
+	}%
+    \addtocounter{wordCounter}{1}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+    %   \vspace{0mm}
+    }
+}
+
+%============================================== SYMBOLS ===================================================
+% Symbols
+\renewcommand \logowidth {11pt}
+\newcommand{\bookLogo}{\phantom{}\\\phantom{}\hspace{5.5mm}\normalfont\small\bcbook\hspace{1mm}}
+\newcommand{\penLogo}{\phantom{}\\\phantom{}\hspace{5.5mm}\normalfont\small\bcplume\hspace{1mm}}
+\newcommand{\magnifierLogo}{\phantom{}\\\phantom{}\hspace{5.5mm}\normalfont\small\bcloupe\hspace{1mm}}
+% \newcommand{\defnumber}{\phantom{}\hspace{0mm}\degree\hspace{2mm}}
+% \newcommand{\celcius}{\phantom{}\hspace{0mm}\degree\hspace{0mm}C}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+%=============================================== COLORS ===================================================
+% Defining colors
+\definecolor{headcolor}{RGB}{221, 101, 80}      % Header color          
+\definecolor{titlecolor}{RGB}{82, 190, 128}     % Title initial color   
+\definecolor{descrcolor}{RGB}{33, 33, 33}       % Description color     
+\definecolor{brickred}{rgb}{0.8, 0.25, 0.33}    % Letter color          
+\definecolor{wood}{RGB}{56, 93, 229}            % Letter color          
+\definecolor{entrycolor1}{RGB}{41, 128, 185}    % Entry word color 1  
+\definecolor{entrycolor2}{RGB}{35, 66, 94}      % Entry word color 2  
+\definecolor{defcolor}{RGB}{44, 44, 44}         % Definition color      
+\definecolor{autcolor}{rgb}{0.5,0.5,0.5}        % Author color          
+\definecolor{excolor}{RGB}{58, 140, 101}        % Exemple color         
+\definecolor{typecolor}{RGB}{125, 60, 152}      % Comment color         
+\definecolor{rulecolor}{RGB}{122, 122, 122}     % Rule color            
+\definecolor{bordercolor}{RGB}{222, 222, 222}   % Border color          
+\definecolor{grey_50}{RGB}{50, 50, 50}          % Grey color            
+\definecolor{grey_80}{RGB}{80, 80, 80}          % Grey letter color     
+\definecolor{grey_120}{RGB}{120, 120, 120}      % Grey letter color     
+\definecolor{grey_180}{RGB}{180, 180, 180}      % Grey letter color     
+\definecolor{grey_220}{RGB}{220, 220, 220}      % Grey letter color     
+\definecolor{grey_178}{RGB}{178,178,178}        % Separator color       
+% \definecolor{symbolcolor}{RGB}{88, 88, 88}      %                     
+% \definecolor{autcolor}{RGB}{100, 100, 100}      %                     
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+%============================================= BACKGROUND =================================================
+% Background
+\backgroundsetup{
+scale=1.072,
+color=black,
+opacity=0.12,
+angle=0,
+contents={%
+  \includegraphics[width=\paperwidth,height=\paperheight]{media/img/empty}
+%   \includegraphics[width=\paperwidth,height=\paperheight]{media/img/bkgd1}
+%   \includegraphics[width=\paperwidth,height=\paperheight]{media/img/bkgd2}
+%   \includegraphics[width=\paperwidth,height=\paperheight]{media/img/empty}
+  }%
+}
+
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+%========================================== VRULES MULTICOL ===============================================
+% vrule between multicol
+\setlength{\columnsep}{20pt}
+\setlength{\columnseprule}{0.01pt}
+\renewcommand{\columnseprulecolor}{\color{grey_178}}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+
+%============================================= LETTER SIZE ================================================
+% Section font (for displaying big letter)
+% \sectionfont{\center\color{brickred}\fontsize{30pt}{30pt}\selectfont}
+% \newcommand{\mainLetter}[1]{\vspace{1mm}\center\textcolor{brickred}{\fontsize{30}{30}\selectfont\textbf{#1}}\vspace{1mm}}
+\newcommand{\mainLetter}[1]{\vspace{1mm}\center{\textbf{\textcolor{grey_220}{\fontsize{12}{12}\selectfont#1\fontsize{18}{18}\selectfont#1\fontsize{24}{24}\selectfont#1}\fontsize{30}{30}\selectfont\textcolor{brickred}{#1}\fontsize{24}{24}\selectfont\textcolor{grey_220}{#1\fontsize{18}{18}\selectfont#1\fontsize{12}{12}\selectfont#1}}}\vspace{1mm}}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+%================================================ TABS ====================================================
+% Redefining tab
+\newcommand\tab[1][.75cm]{\\\hspace*{#1}}
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+\input{media/TeX/BodyLib}
+
+%----------------------------------------------------------------------------------------------------------
+%   BODY
+%----------------------------------------------------------------------------------------------------------
+\begin{document}
+
+\begin{center}
+  \vspace*{0mm}
+    \dictTitle\\
+    % \vspace{-2.5mm}\sectionline{brickred}{85}{0.45}\vspace{1mm}
+    % \sectionlinetwo{brickred}{84}
+    % \sectionlinetwo{brickred}{88}
+    \dictAuthor\\
+    % \vspace{0mm}
+    % \rule{0.75\textwidth}{.5pt}
+    \hdashrule[0.5ex]{18cm}{1pt}{1pt}
+\end{center}
+
+\vspace{4mm}
+\dictDescription
+\vspace{2mm}
+
+% \vspace{0mm}
+\hrule height 1.0pt
+% \vspace{0mm}
+
+\begin{multicols}{\colNumber}
+
+% Create dictionary
+\foreach \x in {A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z}{  % Iterates the variable x through the alphabet
+%\foreach \x in {W}{  % Iterates the variable x through the alphabet
+    \IfFileExists{media/data/\x.csv}
+        {\DTLloaddb{entries\x}{media/data/\x.csv}        % CSV to LaTeX DTL database entries creation
+        \dictEntry{\x}                                       % Create dictionary entry
+        }
+        {}
+    }
+
+\vspace{3mm}
+\hrule height 0.5pt
+\vspace{3mm}
+\hrule height 0.5pt
+
+\end{multicols}
+
+\hrule height 1.0pt
+\begin{center}
+\vspace{1mm}
+Ce dictionnaire comporte \textbf{\textit{\arabic{wordCounter}}} entrées
+\vspace{2mm}
+\end{center}
+\hrule height 1.0pt
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+%----------------------------------------------------------------------------------------------------------
+\end{document}
+
+% SOURCE:
+% https://fr.wikipedia.org/wiki/Cat%C3%A9gorie:Figure_de_style
+%

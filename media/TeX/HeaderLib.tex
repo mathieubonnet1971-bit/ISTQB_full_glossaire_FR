@@ -1,0 +1,97 @@
+\PassOptionsToPackage{dvipsnames}{xcolor}
+
+\usepackage[french]{babel}      % French package
+\usepackage[T1]{fontenc}                % Output font encoding for international characters
+\usepackage{lmodern}
+\usepackage[utf8]{inputenc}                 % Required for inputting international characters
+\usepackage{datatool}                       % csv parser
+% \usepackage{palatino}                       % Use the Palatino font
+\usepackage{microtype}                      % Improves spacing
+\usepackage{multicol}                       % Required for splitting text into multiple columns
+% \usepackage[bf,sf,center]{titlesec}         % Required for modifying section titles - bold, sans-serif, centered
+\usepackage{sectsty}                        % Secion titles
+\usepackage{gensymb}                        % Symboles
+\usepackage{eso-pic}                        % Put things into background 
+% \usepackage{rotating}                       % Text rotation 
+\usepackage{ifthen}                         % If then package
+\usepackage{graphicx}                       % Enhanced support for graphics               
+\usepackage{bclogo}                         % To get \bcloupe and others...
+\usepackage{xstring}                        % String manipulation
+\usepackage{lettrine}                       % First letter as a capital letter
+\usepackage[hidelinks]{hyperref}            % For first letter link
+\usepackage{fancyhdr}                       % Required for modifying headers and footers
+%\usepackage{extramarks}                     % For header
+\usepackage{blindtext}                      % For links
+\usepackage{textcomp}                       % Text Companion fonts
+\usepackage{dashrule}                       % Dashed rules
+\usepackage{draftwatermark}                 % Page watermark (brouillon, draft, confidential...)
+\usepackage{pifont}                         % Dingbats list
+\usepackage[object=vectorian]{pgfornament}  % For fancy rules http://altermundus.com/pages/tkz/ornament/index.html
+\usepackage{framed}                         % Framed or shaded regions that can break across pages
+\usepackage[pages=all]{background}          % Background
+\usepackage{tipa}
+\usepackage{mfirstuc}
+%\usepackage{newunicodechar}
+\usepackage{pgffor}							% For \foreach loop
+\usepackage{vwcol}
+%----------------------------------------------------------------------------------------
+
+\usepackage[
+    left = \flqq{},% 
+    right = \frqq{},% 
+    leftsub = \flq{},% 
+    rightsub = \frq{} %
+]{dirtytalk}
+
+
+\DeclareUnicodeCharacter{025B}{\ensuremath{\varepsilon}}
+\DeclareUnicodeCharacter{02C8}{\ensuremath{'}}
+\DeclareUnicodeCharacter{0254}{\ensuremath{\raisebox{\depth}{\rotatebox[origin=c]{180}{c}}}}
+\DeclareUnicodeCharacter{0272}{\ensuremath{n}}
+
+\setlength{\headheight}{12.2mm}
+
+% Latin Alphabet
+\newcounter{Aletter}\renewcommand{\theAletter}{A}
+\newcounter{Bletter}\renewcommand{\theBletter}{B}
+\newcounter{Cletter}\renewcommand{\theCletter}{C}
+\newcounter{Dletter}\renewcommand{\theDletter}{D}
+\newcounter{Eletter}\renewcommand{\theEletter}{E}
+\newcounter{Fletter}\renewcommand{\theFletter}{F}
+\newcounter{Gletter}\renewcommand{\theGletter}{G}
+\newcounter{Hletter}\renewcommand{\theHletter}{H}
+\newcounter{Iletter}\renewcommand{\theIletter}{I}
+\newcounter{Jletter}\renewcommand{\theJletter}{J}
+\newcounter{Kletter}\renewcommand{\theKletter}{K}
+\newcounter{Lletter}\renewcommand{\theLletter}{L}
+\newcounter{Mletter}\renewcommand{\theMletter}{M}
+\newcounter{Nletter}\renewcommand{\theNletter}{N}
+\newcounter{Oletter}\renewcommand{\theOletter}{O}
+\newcounter{Pletter}\renewcommand{\thePletter}{P}
+\newcounter{Qletter}\renewcommand{\theQletter}{Q}
+\newcounter{Rletter}\renewcommand{\theRletter}{R}
+\newcounter{Sletter}\renewcommand{\theSletter}{S}
+\newcounter{Tletter}\renewcommand{\theTletter}{T}
+\newcounter{Uletter}\renewcommand{\theUletter}{U}
+\newcounter{Vletter}\renewcommand{\theVletter}{V}
+\newcounter{Wletter}\renewcommand{\theWletter}{W}
+\newcounter{Xletter}\renewcommand{\theXletter}{X}
+\newcounter{Yletter}\renewcommand{\theYletter}{Y}
+\newcounter{Zletter}\renewcommand{\theZletter}{Z}
+
+
+% Patch to use \hypertarget with accents
+\makeatletter
+    \long\def\hyper@@anchor#1#2{%
+      \pdfstringdef\@temp@anchorpdfstring{#1}%
+      \@hyper@@anchor\@temp@anchorpdfstring\relax#2\relax%
+    }
+    \def\hyperlink#1#2{%
+       \pdfstringdef\@temp@anchorpdfstring{#1}%
+       \hyper@@link{}{\@temp@anchorpdfstring}{#2}%
+    }
+\makeatother
+
+% Word counter
+\newcounter{wordCounter}
+\setcounter{wordCounter}{0}

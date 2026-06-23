@@ -1,0 +1,15 @@
+word|definition|syn|ref
+IDEAL |Un modèle d'amélioration de l'organisation qui sert de feuille de route pour démarrer, planifier et mettre en œuvre des actions d'amélioration. Le modèle IDEAL est nommé d'après les cinq phases qu'il décrit.|| IDEAL:  démarrage (Initiating), diagnostic (Diagnosing), planification (Establishing), mise en œuvre (Acting), apprentissage (Learning).
+IHM |Acronyme de Interface Homme/Machine.||
+Implémentation des tests |L'activité qui prépare le testware nécessaire à l'exécution des tests sur la base de l'analyse et de la conception des tests. ||
+Indépendance du test |Séparation des responsabilités qui favorise l’atteinte des objectifs de test. ||Ref : D’après DO-178b
+Indicateur de performance |Un métrique de haut niveau de rentabilité et/ou d’efficacité utilisé pour guider et contrôler le développement progressif, p. ex., le glissement du temps de développement logiciel.|Synonyme : Indicateur clé de performance |Ref : CMMI
+Infrastructure de test |Ressources organisationnelles nécessaires pour réaliser des tests telles que les environnements de test, les outils de test, les procédures et un environnement bureautique. ||
+Inspection |Un type de revue formelle visant à identifier les problèmes d'un produit d’activités, qui fournit des mesures pour améliorer le processus de revue et le processus de développement de logiciels. ||Ref : D’après ISO 20246
+Instruction |Une entité dans un langage de programmation, qui est typiquement la plus petite unité indivisible d’exécution.|Synonyme : Instruction dans le code source |
+Instruction exécutable |Une instruction qui, quand elle est compilée, est traduite en code objet, et sera exécutée de façon procédurale quand le programme s’exécute et peut effectuer une action sur des données ou le déroulement du programme. ||
+Intégration |Le processus de combiner des composants ou systèmes en assemblages plus grands. ||
+Intégration fonctionnelle |Une approche d’intégration qui combine les composants ou systèmes dans le but de permettre rapidement le fonctionnement d’une fonctionnalité de base.|Voir aussi : Tests d’intégration |
+Intelligibilité |Capacité d’un produit logiciel de permettre à l’utilisateur de comprendre si le logiciel est approprié, et comment il peut être utilisé pour des tâches particulières et des conditions d’utilisation.|Voir aussi : Utilisabilité |Ref : ISO 25010
+Interface utilisateur |Tous les composants d'un système qui fournissent des informations et des contrôles permettant à l'utilisateur d'accomplir des tâches spécifiques avec le système. ||
+Interopérabilité |La mesure selon laquelle deux ou plusieurs composants ou systèmes peuvent échanger de l'information et utiliser l'information qui a été échangée. ||Ref : D’après ISO 25010

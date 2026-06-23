@@ -1,0 +1,12 @@
+* Create and fill ".csv" files (note: files must be name by the desired letter - lower or upper case). Empty files will create the letter title without any data in it. Skipping some letter will not create the letter title.
+* Note:
+    - % => must be replaced with \%
+    - _ => must be replaced with \_
+    - \tab => line break + tab
+    - \hyperlink{ÉNUMÉRATION}{\textbf{énumération}} => creates a link to desired entry (accents and spaces included)
+* Copy them to "./media/data"
+* Do all desired modifications in "Dictionary.tex" file (title, author, csv column names, csv separator...)
+* Compile
+* Done!
+
+ MBO - November 21 2021

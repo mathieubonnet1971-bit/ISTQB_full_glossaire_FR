@@ -1,0 +1,4 @@
+word|definition|syn|ref
+Base de test |L'ensemble des connaissances utilisées comme base pour l'analyse et la conception des tests. || Ref : D’après TMap
+Bouchon |Une implémentation spéciale ou squelettique d’un composant logiciel, utilisé pour développer ou tester un composant qui l’appelle ou en est dépendant. Cela remplace un composant appelé. || Ref : D’après IEEE 610
+Burndown chart |Un graphique partagé qui représente l'effort réalisé par rapport au temps dans une itération. Il montre l'état et la tendance de la complétion des tâches de l'itération. L'axe des X représente généralement les jours du sprint, tandis que l'axe des Y représente l'effort restant (habituellement soit en heures d'ingénierie optimales, soit en points). ||
